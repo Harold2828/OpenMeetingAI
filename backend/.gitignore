@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.env
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+__pycache__/
+db.sqlite3
+
+# Media / static files (optional, if generated locally)
+media/
+staticfiles/
+
+# Django migrations (compiled cache files, but keep actual migration scripts)
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
